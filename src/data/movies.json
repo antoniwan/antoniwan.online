@@ -2,7 +2,7 @@
   "version": 1,
   "profileUrl": "https://letterboxd.com/antoniwan/",
   "rssUrl": "https://letterboxd.com/antoniwan/rss/",
-  "refreshedAt": "2026-11-23T22:06:25.355Z",
+  "refreshedAt": "2026-11-28T18:17:59.491Z",
   "movies": [
     {
       "id": "72-hours-2026",
@@ -241,6 +241,21 @@
           "watchedOn": "2026-07-25",
           "rating": 4,
           "rewatch": false
+        }
+      ]
+    },
+    {
+      "id": "donnie-darko",
+      "title": "Donnie Darko",
+      "year": 2001,
+      "posterUrl": "https://a.ltrbxd.com/resized/sm/upload/ye/jq/f3/22/nmb4QhCRmdfNP6rgb81yUFgI83l-0-600-0-900-crop.jpg?v=caa3999c6f",
+      "watches": [
+        {
+          "id": "letterboxd-watch-1605838353",
+          "href": "https://letterboxd.com/antoniwan/film/donnie-darko/",
+          "watchedOn": "2026-11-26",
+          "rating": 4.5,
+          "rewatch": true
         }
       ]
     },
@@ -952,6 +967,21 @@
           "href": "https://letterboxd.com/antoniwan/film/the-odyssey-2026/",
           "watchedOn": "2026-11-15",
           "rating": 5,
+          "rewatch": false
+        }
+      ]
+    },
+    {
+      "id": "the-ruins",
+      "title": "The Ruins",
+      "year": 2008,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/5/5/5/5/45555-the-ruins-0-600-0-900-crop.jpg?v=9039205d96",
+      "watches": [
+        {
+          "id": "letterboxd-watch-1605825194",
+          "href": "https://letterboxd.com/antoniwan/film/the-ruins/",
+          "watchedOn": "2026-11-27",
+          "rating": 3.5,
           "rewatch": false
         }
       ]

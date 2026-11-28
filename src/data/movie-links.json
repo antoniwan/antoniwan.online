@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-11-28",
   "links": {
     "72-hours-2026": {
       "wikidata": "Q136339220",
@@ -70,6 +70,11 @@
       "wikidata": "Q126683577",
       "wikipedia": "https://en.wikipedia.org/wiki/Disclosure_Day",
       "imdb": "https://www.imdb.com/title/tt15047880/"
+    },
+    "donnie-darko": {
+      "wikidata": "Q426828",
+      "wikipedia": "https://en.wikipedia.org/wiki/Donnie_Darko",
+      "imdb": "https://www.imdb.com/title/tt0246578/"
     },
     "dracula-2025": {
       "wikidata": "Q125187519",
@@ -290,6 +295,11 @@
       "wikidata": "Q131547207",
       "wikipedia": "https://en.wikipedia.org/wiki/The_Odyssey_(2026_film)",
       "imdb": "https://www.imdb.com/title/tt33764258/"
+    },
+    "the-ruins": {
+      "wikidata": "Q772260",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Ruins_(film)",
+      "imdb": "https://www.imdb.com/title/tt0963794/"
     },
     "the-whisper-man": {
       "wikidata": "Q133852597",
