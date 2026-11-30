@@ -2,7 +2,7 @@
   "version": 1,
   "profileUrl": "https://letterboxd.com/antoniwan/",
   "rssUrl": "https://letterboxd.com/antoniwan/rss/",
-  "refreshedAt": "2026-11-28T18:17:59.491Z",
+  "refreshedAt": "2026-11-30T23:28:40.180Z",
   "movies": [
     {
       "id": "72-hours-2026",
@@ -1057,6 +1057,21 @@
           "href": "https://letterboxd.com/antoniwan/film/voicemails-for-isabelle/",
           "watchedOn": "2026-06-25",
           "rating": 4,
+          "rewatch": false
+        }
+      ]
+    },
+    {
+      "id": "warfare",
+      "title": "Warfare",
+      "year": 2025,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/1/2/4/7/0/1/1124701-warfare-0-600-0-900-crop.jpg?v=f379233a1b",
+      "watches": [
+        {
+          "id": "letterboxd-watch-1609280399",
+          "href": "https://letterboxd.com/antoniwan/film/warfare/",
+          "watchedOn": "2026-11-29",
+          "rating": 3,
           "rewatch": false
         }
       ]

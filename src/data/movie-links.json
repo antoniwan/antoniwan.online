@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-30",
   "links": {
     "72-hours-2026": {
       "wikidata": "Q136339220",
@@ -325,6 +325,11 @@
       "wikidata": "Q139665886",
       "wikipedia": "https://en.wikipedia.org/wiki/Voicemails_for_Isabelle",
       "imdb": "https://www.imdb.com/title/tt10375624/"
+    },
+    "warfare": {
+      "wikidata": "Q125217247",
+      "wikipedia": "https://en.wikipedia.org/wiki/Warfare_(film)",
+      "imdb": "https://www.imdb.com/title/tt31434639/"
     },
     "weapons-2025": {
       "wikidata": "Q126487478",
