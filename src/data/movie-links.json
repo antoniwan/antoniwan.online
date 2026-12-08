@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-08",
   "links": {
     "72-hours-2026": {
       "wikidata": "Q136339220",
       "wikipedia": "https://en.wikipedia.org/wiki/72_Hours_(2026_film)",
       "imdb": "https://www.imdb.com/title/tt36304003/"
+    },
+    "a-knights-tale": {
+      "wikidata": "Q114076",
+      "wikipedia": "https://en.wikipedia.org/wiki/A_Knight%27s_Tale",
+      "imdb": "https://www.imdb.com/title/tt0183790/"
     },
     "alice-in-wonderland-1951": {
       "wikidata": "Q189875",
@@ -80,6 +85,11 @@
       "wikidata": "Q125187519",
       "wikipedia": "https://en.wikipedia.org/wiki/Dracula_(2025_French_film)",
       "imdb": "https://www.imdb.com/title/tt31434030/"
+    },
+    "edward-scissorhands": {
+      "wikidata": "Q217182",
+      "wikipedia": "https://en.wikipedia.org/wiki/Edward_Scissorhands",
+      "imdb": "https://www.imdb.com/title/tt0099487/"
     },
     "elio": {
       "wikidata": "Q113879962",
