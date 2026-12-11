@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-11",
   "links": {
     "72-hours-2026": {
       "wikidata": "Q136339220",
@@ -85,6 +85,11 @@
       "wikidata": "Q125187519",
       "wikipedia": "https://en.wikipedia.org/wiki/Dracula_(2025_French_film)",
       "imdb": "https://www.imdb.com/title/tt31434030/"
+    },
+    "dreamquil": {
+      "wikidata": "Q125880828",
+      "wikipedia": "https://en.wikipedia.org/wiki/DreamQuil",
+      "imdb": "https://www.imdb.com/title/tt27733119/"
     },
     "edward-scissorhands": {
       "wikidata": "Q217182",

@@ -2,7 +2,7 @@
   "version": 1,
   "profileUrl": "https://letterboxd.com/antoniwan/",
   "rssUrl": "https://letterboxd.com/antoniwan/rss/",
-  "refreshedAt": "2026-12-08T21:58:39.300Z",
+  "refreshedAt": "2026-12-11T03:38:47.695Z",
   "movies": [
     {
       "id": "72-hours-2026",
@@ -285,6 +285,21 @@
           "href": "https://letterboxd.com/antoniwan/film/dracula-2025/",
           "watchedOn": "2026-08-22",
           "rating": 4,
+          "rewatch": false
+        }
+      ]
+    },
+    {
+      "id": "dreamquil",
+      "title": "DreamQuil",
+      "year": 2026,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/0/1/4/5/3/7/1014537-dreamquil-0-600-0-900-crop.jpg?v=6fd244b07d",
+      "watches": [
+        {
+          "id": "letterboxd-watch-1623531281",
+          "href": "https://letterboxd.com/antoniwan/film/dreamquil/",
+          "watchedOn": "2026-12-09",
+          "rating": 4.5,
           "rewatch": false
         }
       ]
