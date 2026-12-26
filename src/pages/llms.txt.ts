@@ -23,7 +23,7 @@ export const GET: APIRoute = async () => {
 
 > ${SITE.tagline}
 
-${SITE.name} (${SITE.handle}) is a technical program manager at Stanley Black & Decker and a member of SBD Digital, the team behind its websites and apps and the services behind them. There he is the product owner for the AI innovation group and one of the technical people in the product design group. He is a former CTO who no longer writes code himself: he directs AI agents that write it, and makes the product, design, and judgment calls. He is learning to make games (Uplift, a tower game in the browser, Lifesworn, an action RPG in Godot, and The Object, a browser art piece about first contact), made Unblinking, a desktop companion in Rust that watches you through your webcam without going online, writes essays and devlogs at Notes, builds small web things, and makes music. Born in Puerto Rico, based in Florida, a father.
+${SITE.name} (${SITE.handle}) is a technical program manager at Stanley Black & Decker and a member of SBD Digital, the team behind its websites and apps and the services behind them. There he is the product owner for the AI innovation group and one of the technical people in the product design group. He is a former CTO who no longer writes code himself: he directs AI agents that write it, and makes the product, design, and judgment calls. He is learning to make games (Chronicle of Remembrance, a 3D action RPG in a world of blocks, Uplift, a tower game in the browser, Lifesworn, an action RPG in Godot, Cute Dragons X, a cozy dragon game for kids, Rescue Copter X, an arcade rescue game, and The Object, a browser art piece about first contact), makes tools for painting and practising music (Sky First Oil Painting, Fermata, Keys Wizard, Jam Buddy X), made Unblinking, a desktop companion in Rust that watches you through your webcam without going online, writes essays and devlogs at Notes, builds small web things, and makes music. Born in Puerto Rico, based in Florida, a father.
 
 This is his personal site: who he is, how he works, what he builds, and where else he is. It has no contact form. For consulting or any business matter, go to ${SITE.company.name}, his company. His personal email is ${SITE.email}.
 
@@ -31,7 +31,7 @@ Principles: ${principles.map((p) => p.title).join('; ')}.
 
 ## Site
 
-- [Home](${url('/')}): who he is, the latest essays, his games, desktop app, and picture books, and every link
+- [Home](${url('/')}): who he is, the latest essays, his games, apps and tools, and picture books, and every link
 - [About](${url('/about')}): his work at Stanley Black & Decker, background, what he makes, how he works and his principles, and the company
 - [Collections](${url('/collections')}): what he is reading, watching, and playing lately, with the way into the three catalogues: books, movies, and games
 - [Books](${url('/collections/books')}): searchable reading library of ${count(books.length)} books, each marked read, reading, to read, or abandoned; public data at ${url('/collections/books.json')}
@@ -49,7 +49,7 @@ ${projectCategories
     (category) =>
       `### ${category.title}\n\n${projects
         .filter((project) => project.category === category.id)
-        .map((project) => `- [${project.title}](${url(project.href)}): ${project.body}${project.repo ? ` Source: ${project.repo}.` : ''}${(project.alsoOn ?? []).map((place) => ` Also on ${place.name}: ${place.href}.`).join('')}`)
+        .map((project) => `- [${project.title}](${url(project.href)}): ${project.subtitle ? `${project.subtitle}. ` : ''}${project.body}${project.repo ? ` Source: ${project.repo}.` : ''}${(project.alsoOn ?? []).map((place) => ` Also on ${place.name}: ${place.href}.`).join('')}`)
         .join('\n')}`,
   )
   .join('\n\n')}
@@ -70,7 +70,7 @@ ${workAreas.map((area) => `- ${area.title}: ${area.body}`).join('\n')}
 
 ## Company
 
-- [${SITE.company.name}](${SITE.company.llmsUrl}): his company; consulting now, soap later; it publishes the picture books
+- [${SITE.company.name}](${SITE.company.llmsUrl}): his company; it publishes his games, picture books, and free tools, takes consulting work, and plans to sell soap in early 2027
 - [Consulting](${SITE.company.consultingUrl}): AI and engineering consulting, and the only contact form
 
 ## Picture books

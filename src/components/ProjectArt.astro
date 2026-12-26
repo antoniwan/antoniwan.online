@@ -8,18 +8,18 @@ interface Props {
 }
 
 // A featured project's picture: the game's logo on its own stage, a still from the work, or the book's CSS illustration.
-// The logo carries the game's name, so it is the title's text alternative; stills and the books' art are decoration.
+// Every tile prints its title as text, so the logo, the stills, and the books' art are all decoration.
 const { project, size = 'card' } = Astro.props;
 const art = project.featured?.art;
 ---
 
 {art === 'logo' && project.logo ? (
-  <span class:list={['project-art', 'project-art--stage', `project-art--${project.featured?.id}`, `project-art--${size}`]}>
+  <span class:list={['project-art', 'project-art--stage', `project-art--${project.featured?.id}`, `project-art--${size}`]} aria-hidden="true">
     <img
       src={project.logo.src}
       width={project.logo.width}
       height={project.logo.height}
-      alt={project.title}
+      alt=""
       class:list={{ 'is-pixelated': project.logo.pixelated }}
       loading="lazy"
       decoding="async"
