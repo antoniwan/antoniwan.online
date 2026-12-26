@@ -26,16 +26,86 @@ export interface Project {
 }
 
 /**
- * My own things that I still run, newest first within each displayed category.
+ * My own things that I still run. Lifesworn leads, then Uplift, the one people play most; the rest go newest first within each displayed category.
  * Work I built and handed over to others is in workForOthers.
  */
 export const projects: Project[] = [
+  {
+    title: 'Lifesworn',
+    category: 'games-and-books',
+    href: 'https://lifesworn.com',
+    body: "A 3D action RPG, and the game I've been dreaming about for years. You make your own champion and live their life. There's no studio: I make every call, and AI agents write the code, in Godot. It's coming to Steam for Windows, Mac, and Linux, with a demo, when it's ready. Next up: the first region, playable from start to finish.",
+    stack: 'Godot, GDScript',
+    logo: { src: '/projects/lifesworn-logo.svg', width: 170, height: 54 },
+    featured: { id: 'lifesworn', art: 'logo', line: 'Coming to Steam, demo too', action: 'Visit lifesworn.com', lead: true },
+  },
+  {
+    title: 'Uplift',
+    category: 'games-and-books',
+    href: 'https://uplifttowergame.com',
+    body: "My take on SimTower, and the game people play most: build a tower floor by floor and keep its people moving. No money to run out of and no penalties. Free while I test it, in nine languages, and players' notes shape it.",
+    stack: 'TypeScript, PixiJS, SolidJS',
+    logo: { src: '/projects/uplift-logo.png', width: 100, height: 88, pixelated: true },
+    featured: { id: 'uplift', art: 'logo', line: 'Free to play in your browser', action: 'Play Uplift' },
+  },
+  {
+    title: 'Cute Dragons X',
+    category: 'games-and-books',
+    href: 'https://cute-dragons-x.vercel.app',
+    body: 'A cozy 3D dragon game for kids, made with my family. Make your own little dragon, then fly, hug, race, and build a home with friends. No fighting and no losing.',
+    stack: 'Godot, GDScript',
+    still: { src: '/projects/cute-dragons-x.webp', width: 960, height: 540 },
+    featured: { id: 'cute-dragons-x', art: 'still', line: 'Coming to the App Store, Steam, and itch.io', action: 'Meet the Dragons' },
+  },
+  {
+    title: 'Rescue Copter X',
+    category: 'games-and-books',
+    href: 'https://www.stronghandssoftheart.com/games#rescue-copter-x',
+    body: 'An arcade helicopter rescue game. Winch people off roofs, hilltops, and rafts, put out fires, and spend your pay on a better copter. Lives saved is the score, and the crew never carries weapons.',
+    stack: 'Godot, GDScript',
+    still: { src: '/projects/rescue-copter-x.webp', width: 960, height: 540 },
+    featured: { id: 'rescue-copter-x', art: 'still', line: 'Coming to the App Store, Steam, and itch.io', action: 'See Rescue Copter X' },
+  },
+  {
+    title: 'Fermata',
+    category: 'apps-and-tools',
+    href: 'https://www.stronghandssoftheart.com/tools#fermata',
+    body: 'A Mac app for practising songs on piano or guitar. It reads my own song library, shows my part as falling notes, notation, or tab, and waits until I play the right notes. The songs never leave the Mac.',
+    stack: 'Swift, SwiftUI',
+    still: { src: '/projects/fermata.webp', width: 960, height: 515 },
+    featured: { id: 'fermata', art: 'still', line: 'Coming to the Mac', action: 'See Fermata' },
+  },
+  {
+    title: 'Sky First Oil Painting',
+    category: 'apps-and-tools',
+    href: 'https://wet-on-wet-studio.vercel.app',
+    repo: 'https://github.com/antoniwan/wet-on-wet-studio',
+    body: 'An oil painting simulator for practising wet-on-wet landscapes. Mix paint on a palette, load a brush, and follow a guided painting step by step, or paint freely, with a mouse, a touchpad, or a finger.',
+    stack: 'TypeScript, React, Vite',
+    still: { src: '/projects/sky-first.webp', width: 640, height: 480 },
+    featured: { id: 'sky-first', art: 'still', line: 'Free in your browser', action: 'Open Sky First' },
+  },
+  {
+    title: 'Jam Buddy X',
+    category: 'apps-and-tools',
+    href: 'https://www.stronghandssoftheart.com/tools#jam-buddy-x',
+    body: 'A jamming buddy for when I play guitar or piano. For now it is a drummer that follows along: pick a song form, a beat, and a kit, and it plays the parts and fills into the next one. Not out yet; there are screenshots and a short video.',
+    stack: 'In progress',
+  },
+  {
+    title: 'Peak Hold',
+    category: 'apps-and-tools',
+    href: 'https://github.com/antoniwan/peak-hold',
+    repo: 'https://github.com/antoniwan/peak-hold',
+    body: 'A desktop decibel meter for Windows and Mac. It listens to the microphone, holds the loudest level it has heard until I reset it, and lives in the tray or the menu bar. Build it from source.',
+    stack: 'Rust, Tauri',
+  },
   {
     title: 'Keys Wizard',
     category: 'apps-and-tools',
     href: 'https://keys.antoniwan.online',
     repo: 'https://github.com/antoniwan/keys-wizard',
-    body: 'A page that teaches me songs on my MIDI keyboard. I open a MIDI, Guitar Pro, or tab file, the notes fall onto the keys, and the song waits until I play the right one. A staff above the notes helps me learn to read music.',
+    body: 'A page that teaches me songs on my MIDI keyboard. I open a MIDI, Guitar Pro, or tab file, the notes fall onto the keys, and the song waits until I play the right one. A staff above the notes helps me learn to read music. Fermata will replace it; until then it stays online and gets fixes.',
     stack: 'TypeScript, Vite, Web MIDI',
     still: { src: '/projects/keys-wizard.webp', width: 960, height: 720 },
     featured: { id: 'keys-wizard', art: 'still', line: 'Free in your browser', action: 'Open Keys Wizard' },
@@ -70,24 +140,6 @@ export const projects: Project[] = [
     stack: 'Astro, TypeScript',
   },
   {
-    title: 'Lifesworn',
-    category: 'games-and-books',
-    href: 'https://lifesworn.com',
-    body: "A 3D action RPG, and the game I've been dreaming about for years. You make your own champion and live their life. There's no studio: I make every call, and AI agents write the code, in Godot. It's coming to Steam for Windows, Mac, and Linux, with a demo, when it's ready. Next up: the first region, playable from start to finish.",
-    stack: 'Godot, GDScript',
-    logo: { src: '/projects/lifesworn-logo.svg', width: 170, height: 54 },
-    featured: { id: 'lifesworn', art: 'logo', line: 'Coming to Steam, demo too', action: 'Visit lifesworn.com', lead: true },
-  },
-  {
-    title: 'Uplift',
-    category: 'games-and-books',
-    href: 'https://uplifttowergame.com',
-    body: "My take on SimTower: build a tower floor by floor and keep the elevators moving. Still early, and players' notes shape it.",
-    stack: 'TypeScript, PixiJS, SolidJS',
-    logo: { src: '/projects/uplift-logo.png', width: 100, height: 88, pixelated: true },
-    featured: { id: 'uplift', art: 'logo', line: 'Free to play in your browser', action: 'Play Uplift' },
-  },
-  {
     title: 'antoniwan.online',
     category: 'websites-and-writing',
     href: '/',
@@ -100,7 +152,7 @@ export const projects: Project[] = [
     category: 'websites-and-writing',
     href: 'https://www.stronghandssoftheart.com',
     repo: 'https://github.com/Strong-Hands-Soft-Heart/stronghandssoftheart.com',
-    body: "My company's site: consulting now, two picture books, and soap planned for late 2026. Built from its own design system; the moving background is drawn from the company's mark.",
+    body: "My company's site. The company publishes my games, picture books, and free tools, takes consulting work, and plans to sell soap in early 2027. Rebuilt from scratch in December 2026 around the games.",
     stack: 'Astro, WebGL',
   },
   {

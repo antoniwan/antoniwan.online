@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.48.0 — 2026-12-26
+
+- Add Cute Dragons X and Rescue Copter X, the two games on their way to the App Store, Steam, and itch.io, to Projects and Home, each with a frame from the game.
+- Add the tools: Fermata (coming to the Mac) and Sky First Oil Painting get tiles with screenshots; Jam Buddy X and Peak Hold join Also made. Keys Wizard says Fermata will replace it.
+- Put Lifesworn and Uplift first on Home, and Uplift first on the Projects shelf, and say more about Uplift: no money to run out of, nine languages, free while I test it.
+- Say what Strong Hands, Soft Heart does now: it publishes my games, picture books, and free tools, takes consulting work, and plans soap for early 2027. Projects, About, and `/llms.txt` agree.
+- Rewrite Home's Making line, About's Making things, and the opening of `/llms.txt` for the new games and tools.
+
 ## 1.47.2 — 2026-11-15
 
 - Report the page's script errors to Stats, which now has an Errors tab (Umami 3.5.0). Umami strips emails, tokens, and query strings from each report.

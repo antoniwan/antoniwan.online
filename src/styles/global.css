@@ -384,6 +384,10 @@ figure { margin: 0; }
 .project-art--the-object { background: #f0f0ef; }
 .project-art--unblinking { background: #0d0b10; }
 .project-art--keys-wizard { background: #0d0a19; }
+.project-art--fermata { background: #0e0e10; }
+/* The game stills and the painting fill their frame: a crop reads better than bands around a photo-like picture. */
+.project-art--cute-dragons-x, .project-art--rescue-copter-x, .project-art--sky-first { background: #12161c; }
+.project-art--cute-dragons-x img, .project-art--rescue-copter-x img, .project-art--sky-first img { object-fit: cover; }
 @media (prefers-reduced-motion: reduce) { .project-art--stage img { transition: none; } .project__frame:hover img { transform: none; } }
 .project-art.project-art--tile { height: 120px; margin-bottom: .75rem; }
 .project-art--tile.project-art--stage { padding: 1rem; }
