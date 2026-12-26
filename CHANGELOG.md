@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.48.1 — 2026-12-26
+
+- Point Sky First Oil Painting at its new address, sfop.stronghandssoftheart.com, on Projects, Home, and in `/llms.txt`.
+
 ## 1.48.0 — 2026-12-26
 
 - Add Chronicle of Remembrance, a 3D action RPG in a world of blocks, to the front of Projects and Home, with a still from the game.
