@@ -13,46 +13,51 @@ export interface Project {
   alsoOn?: { name: string; href: string }[];
   body: string;
   stack: string;
-  /** A game's own logo. On a featured tile it stands in for the title. */
+  /** One line under the title that says what the thing is. Every featured tile has one. */
+  subtitle?: string;
+  /** A game's own logo, shown as the art of its tile. Decoration: the title sits under it, as on every tile. */
   logo?: { src: string; width: number; height: number; pixelated?: boolean };
-  /** A still from the work itself, for a featured tile with no logo. Decoration: the title sits under it. */
+  /** A still from the work itself. Decoration: the title sits under it. */
   still?: { src: string; width: number; height: number };
   /**
-   * The games, the apps, and the picture books lead Projects as big tiles, and Home shows the same ones as small tiles.
-   * `art` is the logo, a still from the work, or one of the books' CSS illustrations; `line` is one short fact under the text;
-   * `action` labels the tile's one button, which opens `href`. `lead` makes it the wide tile that opens Projects (one project only).
+   * The games, the apps, and the picture books lead Projects as tiles, and Home shows the same ones as small tiles.
+   * `art` is the logo, a still from the work, or one of the books' CSS illustrations; `line` is one short fact, such as where it plays;
+   * `action` labels the tile's one button, which opens `href`.
    */
-  featured?: { id: string; art: 'logo' | 'still' | 'sky' | 'line'; line: string; action: string; lead?: boolean };
+  featured?: { id: string; art: 'logo' | 'still' | 'sky' | 'line'; line: string; action: string };
 }
 
 /**
- * My own things that I still run. Lifesworn leads, then Uplift, the one people play most; the rest go newest first within each displayed category.
+ * My own things that I still run. Chronicle of Remembrance and Uplift lead; the rest go roughly newest first within each displayed category.
  * Work I built and handed over to others is in workForOthers.
  */
 export const projects: Project[] = [
   {
-    title: 'Lifesworn',
+    title: 'Chronicle of Remembrance',
     category: 'games-and-books',
-    href: 'https://lifesworn.com',
-    body: "A 3D action RPG, and the game I've been dreaming about for years. You make your own champion and live their life. There's no studio: I make every call, and AI agents write the code, in Godot. It's coming to Steam for Windows, Mac, and Linux, with a demo, when it's ready. Next up: the first region, playable from start to finish.",
+    href: 'https://www.stronghandssoftheart.com/games#chronicle-of-remembrance',
+    subtitle: 'A 3D action RPG in a world of blocks',
+    body: 'You are the Champion, with a sword, a bow, and a torch, in the Old Wood: infected wolves, a poachers\' camp, and the dead of a cave. Played on a gamepad. Very early, and the name is a working title.',
     stack: 'Godot, GDScript',
-    logo: { src: '/projects/lifesworn-logo.svg', width: 170, height: 54 },
-    featured: { id: 'lifesworn', art: 'logo', line: 'Coming to Steam, demo too', action: 'Visit lifesworn.com', lead: true },
+    still: { src: '/projects/chronicle-of-remembrance.webp', width: 960, height: 540 },
+    featured: { id: 'chronicle-of-remembrance', art: 'still', line: 'In progress', action: 'See Chronicle of Remembrance' },
   },
   {
     title: 'Uplift',
     category: 'games-and-books',
     href: 'https://uplifttowergame.com',
+    subtitle: 'A cozy tower-building game',
     body: "My take on SimTower, and the game people play most: build a tower floor by floor and keep its people moving. No money to run out of and no penalties. Free while I test it, in nine languages, and players' notes shape it.",
     stack: 'TypeScript, PixiJS, SolidJS',
-    logo: { src: '/projects/uplift-logo.png', width: 100, height: 88, pixelated: true },
-    featured: { id: 'uplift', art: 'logo', line: 'Free to play in your browser', action: 'Play Uplift' },
+    still: { src: '/projects/uplift.webp', width: 960, height: 540 },
+    featured: { id: 'uplift', art: 'still', line: 'Free to play in your browser', action: 'Play Uplift' },
   },
   {
     title: 'Cute Dragons X',
     category: 'games-and-books',
     href: 'https://cute-dragons-x.vercel.app',
-    body: 'A cozy 3D dragon game for kids, made with my family. Make your own little dragon, then fly, hug, race, and build a home with friends. No fighting and no losing.',
+    subtitle: 'A cozy 3D dragon game for kids',
+    body: 'Made with my family. Make your own little dragon, then fly, hug, race, and build a home with friends. No fighting and no losing.',
     stack: 'Godot, GDScript',
     still: { src: '/projects/cute-dragons-x.webp', width: 960, height: 540 },
     featured: { id: 'cute-dragons-x', art: 'still', line: 'Coming to the App Store, Steam, and itch.io', action: 'Meet the Dragons' },
@@ -61,16 +66,28 @@ export const projects: Project[] = [
     title: 'Rescue Copter X',
     category: 'games-and-books',
     href: 'https://www.stronghandssoftheart.com/games#rescue-copter-x',
-    body: 'An arcade helicopter rescue game. Winch people off roofs, hilltops, and rafts, put out fires, and spend your pay on a better copter. Lives saved is the score, and the crew never carries weapons.',
+    subtitle: 'An arcade helicopter rescue game',
+    body: 'Winch people off roofs, hilltops, and rafts, put out fires, and spend your pay on a better copter. Lives saved is the score, and the crew never carries weapons.',
     stack: 'Godot, GDScript',
     still: { src: '/projects/rescue-copter-x.webp', width: 960, height: 540 },
     featured: { id: 'rescue-copter-x', art: 'still', line: 'Coming to the App Store, Steam, and itch.io', action: 'See Rescue Copter X' },
   },
   {
+    title: 'Lifesworn',
+    category: 'games-and-books',
+    href: 'https://lifesworn.com',
+    subtitle: 'A 3D action RPG where you make your own champion',
+    body: "The game I've been dreaming about for years. You make your own champion and live their life. There's no studio: I make every call, and AI agents write the code, in Godot. It's coming to Steam for Windows, Mac, and Linux, with a demo, when it's ready.",
+    stack: 'Godot, GDScript',
+    logo: { src: '/projects/lifesworn-logo.svg', width: 170, height: 54 },
+    featured: { id: 'lifesworn', art: 'logo', line: 'Coming to Steam, demo too', action: 'Visit lifesworn.com' },
+  },
+  {
     title: 'Fermata',
     category: 'apps-and-tools',
     href: 'https://www.stronghandssoftheart.com/tools#fermata',
-    body: 'A Mac app for practising songs on piano or guitar. It reads my own song library, shows my part as falling notes, notation, or tab, and waits until I play the right notes. The songs never leave the Mac.',
+    subtitle: 'A Mac app for practising songs',
+    body: 'It reads my own song library, shows my part on piano or guitar as falling notes, notation, or tab, and waits until I play the right notes. The songs never leave the Mac.',
     stack: 'Swift, SwiftUI',
     still: { src: '/projects/fermata.webp', width: 960, height: 515 },
     featured: { id: 'fermata', art: 'still', line: 'Coming to the Mac', action: 'See Fermata' },
@@ -80,10 +97,45 @@ export const projects: Project[] = [
     category: 'apps-and-tools',
     href: 'https://wet-on-wet-studio.vercel.app',
     repo: 'https://github.com/antoniwan/wet-on-wet-studio',
-    body: 'An oil painting simulator for practising wet-on-wet landscapes. Mix paint on a palette, load a brush, and follow a guided painting step by step, or paint freely, with a mouse, a touchpad, or a finger.',
+    subtitle: 'An oil painting simulator',
+    body: 'For practising wet-on-wet landscapes. Mix paint on a palette, load a brush, and follow a guided painting step by step, or paint freely, with a mouse, a touchpad, or a finger.',
     stack: 'TypeScript, React, Vite',
     still: { src: '/projects/sky-first.webp', width: 640, height: 480 },
     featured: { id: 'sky-first', art: 'still', line: 'Free in your browser', action: 'Open Sky First' },
+  },
+  {
+    title: 'Keys Wizard',
+    category: 'apps-and-tools',
+    href: 'https://keys.antoniwan.online',
+    repo: 'https://github.com/antoniwan/keys-wizard',
+    subtitle: 'Learn songs on a MIDI keyboard',
+    body: 'A page that teaches me songs. I open a MIDI, Guitar Pro, or tab file, the notes fall onto the keys, and the song waits until I play the right one. Fermata will replace it; until then it stays online and gets fixes.',
+    stack: 'TypeScript, Vite, Web MIDI',
+    still: { src: '/projects/keys-wizard.webp', width: 960, height: 720 },
+    featured: { id: 'keys-wizard', art: 'still', line: 'Free in your browser', action: 'Open Keys Wizard' },
+  },
+  {
+    title: 'Unblinking',
+    category: 'apps-and-tools',
+    href: 'https://github.com/antoniwan/unblinking-desktop',
+    repo: 'https://github.com/antoniwan/unblinking-desktop',
+    subtitle: 'A small eye that watches you from your desktop',
+    body: 'It watches you through your webcam: it locks on when you sit down, looks for you when you leave, and flinches at a bang. It never goes online.',
+    stack: 'Rust, wgpu, on-device face tracking',
+    still: { src: '/projects/unblinking.webp', width: 320, height: 320 },
+    featured: { id: 'unblinking', art: 'still', line: 'Open source · Windows', action: 'Get it on GitHub' },
+  },
+  {
+    title: 'The Object',
+    category: 'games-and-books',
+    href: 'https://the-object.antoniwan.online',
+    repo: 'https://github.com/antoniwan/the-object',
+    alsoOn: [{ name: 'itch.io', href: 'https://antoniwan.itch.io/the-object' }],
+    subtitle: 'An art piece about first contact',
+    body: 'A liquid thing in your browser that you can touch. It never says what it is. Stay a while and it learns how you touch it.',
+    stack: 'Rust, WebAssembly, WebGL2',
+    still: { src: '/projects/the-object.webp', width: 640, height: 420 },
+    featured: { id: 'the-object', art: 'still', line: 'Free in your browser', action: 'Touch the Object' },
   },
   {
     title: 'Jam Buddy X',
@@ -99,37 +151,6 @@ export const projects: Project[] = [
     repo: 'https://github.com/antoniwan/peak-hold',
     body: 'A desktop decibel meter for Windows and Mac. It listens to the microphone, holds the loudest level it has heard until I reset it, and lives in the tray or the menu bar. Build it from source.',
     stack: 'Rust, Tauri',
-  },
-  {
-    title: 'Keys Wizard',
-    category: 'apps-and-tools',
-    href: 'https://keys.antoniwan.online',
-    repo: 'https://github.com/antoniwan/keys-wizard',
-    body: 'A page that teaches me songs on my MIDI keyboard. I open a MIDI, Guitar Pro, or tab file, the notes fall onto the keys, and the song waits until I play the right one. A staff above the notes helps me learn to read music. Fermata will replace it; until then it stays online and gets fixes.',
-    stack: 'TypeScript, Vite, Web MIDI',
-    still: { src: '/projects/keys-wizard.webp', width: 960, height: 720 },
-    featured: { id: 'keys-wizard', art: 'still', line: 'Free in your browser', action: 'Open Keys Wizard' },
-  },
-  {
-    title: 'Unblinking',
-    category: 'apps-and-tools',
-    href: 'https://github.com/antoniwan/unblinking-desktop',
-    repo: 'https://github.com/antoniwan/unblinking-desktop',
-    body: 'A small magical eye for your desktop. It watches you through your webcam: it locks on when you sit down, looks for you when you leave, and flinches at a bang. It never goes online.',
-    stack: 'Rust, wgpu, on-device face tracking',
-    still: { src: '/projects/unblinking.webp', width: 320, height: 320 },
-    featured: { id: 'unblinking', art: 'still', line: 'Open source · Windows', action: 'Get it on GitHub' },
-  },
-  {
-    title: 'The Object',
-    category: 'games-and-books',
-    href: 'https://the-object.antoniwan.online',
-    repo: 'https://github.com/antoniwan/the-object',
-    alsoOn: [{ name: 'itch.io', href: 'https://antoniwan.itch.io/the-object' }],
-    body: "An art piece about first contact: a liquid thing in your browser that you can touch. It never says what it is. Stay a while and it learns how you touch it.",
-    stack: 'Rust, WebAssembly, WebGL2',
-    still: { src: '/projects/the-object.webp', width: 640, height: 420 },
-    featured: { id: 'the-object', art: 'still', line: 'Free in your browser', action: 'Touch the Object' },
   },
   {
     title: 'Cookbook',
@@ -167,7 +188,8 @@ export const projects: Project[] = [
     category: 'games-and-books',
     href: 'https://the-bent-one-book.stronghandssoftheart.com',
     repo: 'https://github.com/Strong-Hands-Soft-Heart/the-bent-one',
-    body: 'A bilingual picture book with animated spreads. Published by Strong Hands, Soft Heart.',
+    subtitle: 'A bilingual picture book with animated spreads',
+    body: 'Published by Strong Hands, Soft Heart.',
     stack: 'Vite',
     featured: { id: 'the-bent-one', art: 'line', line: 'English and Spanish · Read it online', action: 'Read it online' },
   },
@@ -184,7 +206,8 @@ export const projects: Project[] = [
     category: 'games-and-books',
     href: 'https://mia-the-sun-and-the-moon-web-book.stronghandssoftheart.com',
     repo: 'https://github.com/Strong-Hands-Soft-Heart/book-sun-and-moon',
-    body: 'A bilingual picture book as a web app, written for my daughter and my nephew. Published by Strong Hands, Soft Heart.',
+    subtitle: 'A bilingual picture book for kids',
+    body: 'A web app, written for my daughter and my nephew. Published by Strong Hands, Soft Heart.',
     stack: 'React, Vite',
     featured: { id: 'mia-the-sun-and-the-moon', art: 'sky', line: 'English and Spanish · Free to read', action: 'Read it free' },
   },
