@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.48.2 — 2026-12-26
+
+- Show Chronicle of Remembrance's Champion by a fire at night on its tile, from the game's new footage, in place of the run through the ferns.
+
 ## 1.48.1 — 2026-12-26
 
 - Point Sky First Oil Painting at its new address, sfop.stronghandssoftheart.com, on Projects, Home, and in `/llms.txt`.

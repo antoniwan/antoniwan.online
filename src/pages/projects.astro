@@ -20,7 +20,7 @@ const shelf = featured.filter(project => !isBook(project));
 const books = featured.filter(isBook);
 // The schema.org type and the facts the card states beyond its title, link and text.
 const schemaByTitle: Record<string, Record<string, unknown>> = {
-  'Chronicle of Remembrance': { '@type': 'VideoGame', genre: 'Action role-playing', image: `${SITE.url}/projects/chronicle-of-remembrance.webp` },
+  'Chronicle of Remembrance': { '@type': 'VideoGame', genre: 'Action role-playing', image: `${SITE.url}/projects/chronicle-of-remembrance-night.webp` },
   'Cute Dragons X': { '@type': 'VideoGame', genre: "Children's game", publisher: company, image: `${SITE.url}/projects/cute-dragons-x.webp` },
   'Rescue Copter X': { '@type': 'VideoGame', genre: 'Arcade', publisher: company, image: `${SITE.url}/projects/rescue-copter-x.webp` },
   'Fermata': { '@type': 'SoftwareApplication', applicationCategory: 'EducationalApplication', operatingSystem: 'macOS', image: `${SITE.url}/projects/fermata.webp` },
