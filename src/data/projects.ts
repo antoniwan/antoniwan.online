@@ -39,7 +39,7 @@ export const projects: Project[] = [
     subtitle: 'A 3D action RPG in a world of blocks',
     body: 'You are the Champion, with a sword, a bow, and a torch, in the Old Wood: infected wolves, a poachers\' camp, and the dead of a cave. Played on a gamepad. Very early, and the name is a working title.',
     stack: 'Godot, GDScript',
-    still: { src: '/projects/chronicle-of-remembrance.webp', width: 960, height: 540 },
+    still: { src: '/projects/chronicle-of-remembrance-night.webp', width: 960, height: 540 },
     featured: { id: 'chronicle-of-remembrance', art: 'still', line: 'In progress', action: 'See Chronicle of Remembrance' },
   },
   {
