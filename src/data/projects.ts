@@ -95,7 +95,7 @@ export const projects: Project[] = [
   {
     title: 'Sky First Oil Painting',
     category: 'apps-and-tools',
-    href: 'https://wet-on-wet-studio.vercel.app',
+    href: 'https://wet-on-wet-studio.stronghandssoftheart.com',
     repo: 'https://github.com/antoniwan/wet-on-wet-studio',
     subtitle: 'An oil painting simulator',
     body: 'For practising wet-on-wet landscapes. Mix paint on a palette, load a brush, and follow a guided painting step by step, or paint freely, with a mouse, a touchpad, or a finger.',
