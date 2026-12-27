@@ -62,7 +62,7 @@ const [firstName, ...familyName] = SITE.name.split(' ');
     </h1>
     <p class="hero__intro">
         On most of the internet I'm <strong>{SITE.handle}</strong>. By day I'm a technical
-        program manager at Stanley Black &amp; Decker. The rest of the time I'm <a href="/projects#projects">learning to make
+        program manager at Stanley Black &amp; Decker. The rest of the time I <a href="/projects#projects">make
         games and small tools</a>, and I write at <a href={SITE.notesUrl}>Notes</a>. Boricua in Florida, and a father, which
         is where most of the writing comes from.
     </p>
@@ -82,8 +82,8 @@ const [firstName, ...familyName] = SITE.name.split(' ');
     <div class="section__heading">
       <h2 id="writing-title">Writing</h2>
       <p class="section__lead">
-        I write at <a href={SITE.notesUrl}>Notes</a>: essays on fatherhood, philosophy, culture and work,
-        and the recipes we cook at home.
+        Essays on fatherhood, philosophy, culture and work, and the recipes we cook at home, at
+        <a href={SITE.notesUrl}>Notes</a>.
       </p>
       <a class="text-link" href={`${SITE.notesUrl}/everything`} {...cta('every-post')}>Every post</a>
     </div>
@@ -101,7 +101,7 @@ const [firstName, ...familyName] = SITE.name.split(' ');
   <section class="section section--split" id="making" aria-labelledby="making-title">
     <div class="section__heading">
       <h2 id="making-title">Making</h2>
-      <p class="section__lead">The games I'm learning to make, tools for painting and for practising music, a little eye that lives on your desktop, and two picture books.</p>
+      <p class="section__lead">Games, an art piece, tools for painting and practising music, a little eye that lives on your desktop, and two picture books.</p>
       <a class="text-link" href="/projects">Every project</a>
     </div>
     <ul class="section__body making">

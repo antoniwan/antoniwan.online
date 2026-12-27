@@ -2,7 +2,11 @@
 
 ## 1.48.4 — 2026-12-27
 
-- Home's intro says I make games and small tools, in place of naming only Uplift and Lifesworn.
+- Home's intro says I make games and small tools, in place of naming only Uplift and Lifesworn. Writing no longer repeats "I write at Notes", and Making's line names the art piece and drops "learning to make".
+- Lifesworn is paused: its tile says so and moves to the end of the shelf, About and `/llms.txt` say so, and it leaves Now playing.
+- Now playing adds Chronicle of Remembrance, Cute Dragons X, and Rescue Copter X as games I build, and Grand Theft Auto VI. Star Wars: Zero Company and Star Trek: Voyager – Across the Unknown show PC and 2026. My own games without a logo show their tile's still there.
+- About says I'm writing novels and more books.
+- Notes no longer claims devlogs for Uplift and Lifesworn; it doesn't carry them.
 - About's Making things names Chronicle of Remembrance.
 - Fix two links to a section of Projects that no longer exists: Home's intro now opens the project list, and Collections' note on the picture books opens the books.
 - `/llms.txt` names the llms.txt files of Sky First Oil Painting and Cute Dragons X.
