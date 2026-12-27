@@ -13,7 +13,8 @@
     "subjects": [
       "Personal Development & Self-Help"
     ],
-    "aliases": []
+    "aliases": [],
+    "status": "to-read"
   },
   {
     "title": "12 Rules for Life: An Antidote to Chaos",
@@ -104,7 +105,8 @@
     "subjects": [
       "Relationships & Trauma Recovery"
     ],
-    "aliases": []
+    "aliases": [],
+    "status": "to-read"
   },
   {
     "title": "Atomic Habits",
@@ -526,7 +528,8 @@
     "subjects": [
       "Philosophy & Wisdom"
     ],
-    "aliases": []
+    "aliases": [],
+    "status": "to-read"
   },
   {
     "title": "Methods of Persuasion",
@@ -542,7 +545,8 @@
     "subjects": [
       "Tech & Engineering"
     ],
-    "aliases": []
+    "aliases": [],
+    "status": "to-read"
   },
   {
     "title": "Mujeres que corren con los Lobos",
@@ -662,7 +666,8 @@
     "subjects": [
       "Business & Psychology"
     ],
-    "aliases": []
+    "aliases": [],
+    "status": "to-read"
   },
   {
     "title": "Ruined by Design",
@@ -702,7 +707,8 @@
     "subjects": [
       "Sports & Coaching"
     ],
-    "aliases": []
+    "aliases": [],
+    "status": "to-read"
   },
   {
     "title": "The 48 Laws of Power",
@@ -735,6 +741,17 @@
       "Personal Development & Self-Help"
     ],
     "aliases": []
+  },
+  {
+    "title": "The Art of Happiness",
+    "author": "Epicurus",
+    "subjects": [
+      "Philosophy & Wisdom"
+    ],
+    "aliases": [
+      "On Happiness"
+    ],
+    "status": "reading"
   },
   {
     "title": "The Art of Leadership",
@@ -831,6 +848,15 @@
       "Creative & Design"
     ],
     "aliases": []
+  },
+  {
+    "title": "The Effective Software Engineer",
+    "author": "Addy Osmani",
+    "subjects": [
+      "Tech & Engineering"
+    ],
+    "aliases": [],
+    "status": "reading"
   },
   {
     "title": "The Five Love Languages",

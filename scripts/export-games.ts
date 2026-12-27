@@ -101,7 +101,7 @@ const hoursOverrides: Record<string, { value: number; display: string }> = {
 
 // Playing now, from the vault's October 2026 notes. Only names and status are copied; the script checks both are still mentioned.
 // An entry without `mention` is one Antonio named as playing on October 25, 2026, which the vault may not list yet.
-type ManualGame = { title: string; mention?: string; platforms: string[]; year?: number; builtByMe?: boolean; href?: string; stage?: string; linkLabel?: string };
+type ManualGame = { title: string; mention?: string; platforms: string[]; year?: number; hours?: { value: number; display: string; confidence: 'floor'; source: null }; builtByMe?: boolean; href?: string; stage?: string; linkLabel?: string };
 const manual: ManualGame[] = [
   { title: 'Dune: Awakening', mention: 'Dune: Awakening', platforms: ['Steam'] },
   { title: 'Uplift', mention: 'Uplift', platforms: ['Browser'], builtByMe: true, href: 'https://uplifttowergame.com', stage: 'In playtest', linkLabel: 'Play Uplift' },
@@ -113,7 +113,7 @@ const manual: ManualGame[] = [
   { title: 'Chronicle of Remembrance', platforms: ['PC'], builtByMe: true, href: 'https://www.stronghandssoftheart.com/games#chronicle-of-remembrance', stage: 'In development', linkLabel: 'About the game' },
   { title: 'Cute Dragons X', platforms: [], builtByMe: true, href: 'https://cute-dragons-x.stronghandssoftheart.com', stage: 'In development', linkLabel: 'Website' },
   { title: 'Rescue Copter X', platforms: [], builtByMe: true, href: 'https://www.stronghandssoftheart.com/games#rescue-copter-x', stage: 'In development', linkLabel: 'About the game' },
-  { title: 'Grand Theft Auto VI', platforms: ['PS5'], year: 2026 },
+  { title: 'Grand Theft Auto VI', platforms: ['PS5'], year: 2026, hours: { value: 133, display: '133h+', confidence: 'floor', source: null } },
 ];
 // Games the vault already lists that Antonio named as playing on October 25, 2026.
 const playingNow = ['The Outer Worlds 2'];
@@ -326,7 +326,7 @@ for (const entry of manual) {
     continue;
   }
   if (listed) throw new Error('Manual title already present in the sources: ' + entry.title);
-  records.set(key, { id: slug(entry.title), title: entry.title, year: entry.year ?? null, decade: entry.year ? Math.floor(entry.year / 10) * 10 : null, platforms: entry.platforms, genre: null, status: 'playing', hours: null, progress: null, ...(entry.builtByMe ? { builtByMe: true } : {}), ...(entry.href ? { href: entry.href } : {}), ...(entry.stage ? { stage: entry.stage } : {}), ...(entry.linkLabel ? { linkLabel: entry.linkLabel } : {}), seen: [{ raw: entry.title, where: 'manual' }], aliased: false });
+  records.set(key, { id: slug(entry.title), title: entry.title, year: entry.year ?? null, decade: entry.year ? Math.floor(entry.year / 10) * 10 : null, platforms: entry.platforms, genre: null, status: 'playing', hours: entry.hours ?? null, progress: null, ...(entry.builtByMe ? { builtByMe: true } : {}), ...(entry.href ? { href: entry.href } : {}), ...(entry.stage ? { stage: entry.stage } : {}), ...(entry.linkLabel ? { linkLabel: entry.linkLabel } : {}), seen: [{ raw: entry.title, where: 'manual' }], aliased: false });
 }
 for (const title of playingNow) {
   const record = records.get(matchKey(title));

@@ -1516,7 +1516,12 @@
       ],
       "genre": null,
       "status": "playing",
-      "hours": null,
+      "hours": {
+        "value": 133,
+        "display": "133h+",
+        "confidence": "floor",
+        "source": null
+      },
       "progress": null
     },
     {

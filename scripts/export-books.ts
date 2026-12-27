@@ -1,7 +1,7 @@
 // TypeScript creates a selected public book snapshot from Markdown with Node's standard library.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
-const selection = JSON.parse(readFileSync(new URL('../src/data/book-selection.json', import.meta.url), 'utf8')) as { title: string; author: string; subjects: string[]; aliases: string[]; statusResolution?: string }[];
+const selection = JSON.parse(readFileSync(new URL('../src/data/book-selection.json', import.meta.url), 'utf8')) as { title: string; author: string; subjects: string[]; aliases: string[]; statusResolution?: string; status?: string }[];
 const inventoryIndex = process.argv.indexOf('--inventory');
 if (inventoryIndex === -1 || !process.argv[inventoryIndex + 1]) throw new Error('Provide --inventory with the local Book Library Inventory Markdown path.');
 const inventory = readFileSync(process.argv[inventoryIndex + 1], 'utf8');
@@ -25,7 +25,10 @@ for (const line of inventory.split('\n')) {
     found.set(book.title, values);
   }
 }
+// `status` is Antonio's own word on a book, given in a thread after the inventory was last edited. It wins over the
+// inventory, and a book with one may be missing from the inventory. Drop it once the inventory says the same.
 const books = selection.map(book => {
+  if (book.status) return { id: normalize(book.title + ' ' + book.author).replace(/ /g, '-'), title: book.title, author: book.author, subjects: book.subjects, readingStatus: book.status, ownership: 'unknown', referenceUse: null };
   const values = found.get(book.title);
   if (!values?.size) throw new Error('Selected public title not found in inventory: ' + book.title);
   if (values.size > 1 && (!book.statusResolution || !values.has(book.statusResolution))) throw new Error('Resolve conflicting reading statuses: ' + book.title);
