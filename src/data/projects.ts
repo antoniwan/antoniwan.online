@@ -55,7 +55,7 @@ export const projects: Project[] = [
   {
     title: 'Cute Dragons X',
     category: 'games-and-books',
-    href: 'https://cute-dragons-x.vercel.app',
+    href: 'https://cute-dragons-x.stronghandssoftheart.com',
     subtitle: 'A cozy 3D dragon game for kids',
     body: 'Made with my family. Make your own little dragon, then fly, hug, race, and build a home with friends. No fighting and no losing.',
     stack: 'Godot, GDScript',

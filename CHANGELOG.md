@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.48.3 — 2026-12-27
+
+- Point Cute Dragons X at its own address, cute-dragons-x.stronghandssoftheart.com, on Projects, Home, and in `/llms.txt`.
+
 ## 1.48.2 — 2026-12-26
 
 - Show Chronicle of Remembrance's Champion by a fire at night on its tile, from the game's new footage, in place of the run through the ferns.
