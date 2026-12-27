@@ -105,14 +105,14 @@ type ManualGame = { title: string; mention?: string; platforms: string[]; year?:
 const manual: ManualGame[] = [
   { title: 'Dune: Awakening', mention: 'Dune: Awakening', platforms: ['Steam'] },
   { title: 'Uplift', mention: 'Uplift', platforms: ['Browser'], builtByMe: true, href: 'https://uplifttowergame.com', stage: 'In playtest', linkLabel: 'Play Uplift' },
-  { title: 'Lifesworn', platforms: ['PC'], builtByMe: true, href: 'https://lifesworn.com', stage: 'Paused', linkLabel: 'Website' },
+  { title: 'Lifesworn', platforms: ['PC'], builtByMe: true, href: 'https://lifesworn.com', stage: 'Paused' },
   // Antonio, December 27, 2026: he plays both on PC. Years are the games' 2026 releases.
   { title: 'Star Wars: Zero Company', platforms: ['PC'], year: 2026 },
   { title: 'Star Trek: Voyager – Across the Unknown', platforms: ['PC'], year: 2026 },
   // Antonio, December 27, 2026: his own games in progress, and Grand Theft Auto VI (released November 19, 2026, consoles only).
-  { title: 'Chronicle of Remembrance', platforms: ['PC'], builtByMe: true, href: 'https://www.stronghandssoftheart.com/games#chronicle-of-remembrance', stage: 'In development', linkLabel: 'About the game' },
-  { title: 'Cute Dragons X', platforms: [], builtByMe: true, href: 'https://cute-dragons-x.stronghandssoftheart.com', stage: 'In development', linkLabel: 'Website' },
-  { title: 'Rescue Copter X', platforms: [], builtByMe: true, href: 'https://www.stronghandssoftheart.com/games#rescue-copter-x', stage: 'In development', linkLabel: 'About the game' },
+  { title: 'Chronicle of Remembrance', platforms: ['PC'], builtByMe: true, href: 'https://www.stronghandssoftheart.com/games#chronicle-of-remembrance', stage: 'In development' },
+  { title: 'Cute Dragons X', platforms: [], builtByMe: true, href: 'https://cute-dragons-x.stronghandssoftheart.com', stage: 'In development' },
+  { title: 'Rescue Copter X', platforms: [], builtByMe: true, href: 'https://www.stronghandssoftheart.com/games#rescue-copter-x', stage: 'In development' },
   { title: 'Grand Theft Auto VI', platforms: ['PS5'], year: 2026, hours: { value: 133, display: '133h+', confidence: 'floor', source: null } },
 ];
 // Games the vault already lists that Antonio named as playing on October 25, 2026.

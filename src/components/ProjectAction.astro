@@ -1,0 +1,17 @@
+---
+import type { Project } from '../data/projects';
+import { cta } from '../utils/cta';
+
+interface Props {
+  project: Project;
+}
+
+// A tile's way out. A button opens the thing itself (play it, open it, read it). A project nobody can use yet gets a
+// plain link instead, whose words say where it goes, so it never looks like something to play.
+const { project } = Astro.props;
+const id = project.featured?.id;
+---
+
+{project.aboutLink
+  ? <p class="project__action"><a class="text-link" href={project.href} {...cta(`project-${id}-about`)}>{project.aboutLink}</a></p>
+  : project.featured?.action && <p class="project__action"><a class="button" href={project.href} {...cta(`project-${id}`)}>{project.featured.action}</a></p>}
