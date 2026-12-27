@@ -101,7 +101,7 @@ const schema = {
       ))}
     </ul>
 
-    <ul class="project-books" aria-label="Picture books">
+    <ul class="project-books" id="picture-books" aria-label="Picture books">
       {books.map(project => (
         <li class="project project--book" id={project.featured?.id}>
           <ProjectArt project={project} />

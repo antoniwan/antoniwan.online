@@ -42,7 +42,7 @@ Principles: ${principles.map((p) => p.title).join('; ')}.
 
 ## Projects
 
-In his words. Uplift (https://uplifttowergame.com/llms.txt), Lifesworn (https://lifesworn.com/llms.txt), The Object (https://the-object.antoniwan.online/llms.txt), and Keys Wizard (https://keys.antoniwan.online/llms.txt) have their own llms.txt.
+In his words. Uplift (https://uplifttowergame.com/llms.txt), Lifesworn (https://lifesworn.com/llms.txt), The Object (https://the-object.antoniwan.online/llms.txt), Keys Wizard (https://keys.antoniwan.online/llms.txt), Sky First Oil Painting (https://sfop.stronghandssoftheart.com/llms.txt), and Cute Dragons X (https://cute-dragons-x.stronghandssoftheart.com/llms.txt) have their own llms.txt.
 
 ${projectCategories
   .map(

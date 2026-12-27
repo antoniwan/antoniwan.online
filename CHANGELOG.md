@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.48.4 — 2026-12-27
+
+- Home's intro says I make games and small tools, in place of naming only Uplift and Lifesworn.
+- About's Making things names Chronicle of Remembrance.
+- Fix two links to a section of Projects that no longer exists: Home's intro now opens the project list, and Collections' note on the picture books opens the books.
+- `/llms.txt` names the llms.txt files of Sky First Oil Painting and Cute Dragons X.
+
 ## 1.48.3 — 2026-12-27
 
 - Point Cute Dragons X at its own address, cute-dragons-x.stronghandssoftheart.com, on Projects, Home, and in `/llms.txt`.
