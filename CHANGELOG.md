@@ -6,7 +6,7 @@
 - Lifesworn is paused: its tile says so and moves to the end of the shelf, About and `/llms.txt` say so, and it leaves Now playing.
 - Now playing adds Chronicle of Remembrance, Cute Dragons X, and Rescue Copter X as games I build, and Grand Theft Auto VI. Star Wars: Zero Company and Star Trek: Voyager – Across the Unknown show PC and 2026. My own games without a logo show their tile's still there.
 - About says I'm writing novels and more books.
-- Reading now shows what I'm reading today: Epicurus's The Art of Happiness and Addy Osmani's The Effective Software Engineer. The six books it showed since October go back to To read.
+- Reading now shows what I'm reading today: Epicurus's On Happiness and Addy Osmani's The Effective Software Engineer. The six books it showed since October go back to To read.
 - Grand Theft Auto VI shows at least 133 hours.
 - Notes no longer claims devlogs for Uplift and Lifesworn; it doesn't carry them.
 - About's Making things names Chronicle of Remembrance.

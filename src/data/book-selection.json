@@ -589,6 +589,15 @@
     "aliases": []
   },
   {
+    "title": "On Happiness",
+    "author": "Epicurus",
+    "subjects": [
+      "Philosophy & Wisdom"
+    ],
+    "aliases": [],
+    "status": "reading"
+  },
+  {
     "title": "Operating System Concepts",
     "author": "Abraham Silberschatz",
     "subjects": [
@@ -741,17 +750,6 @@
       "Personal Development & Self-Help"
     ],
     "aliases": []
-  },
-  {
-    "title": "The Art of Happiness",
-    "author": "Epicurus",
-    "subjects": [
-      "Philosophy & Wisdom"
-    ],
-    "aliases": [
-      "On Happiness"
-    ],
-    "status": "reading"
   },
   {
     "title": "The Art of Leadership",

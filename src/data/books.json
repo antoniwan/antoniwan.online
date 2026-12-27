@@ -795,6 +795,17 @@
     "referenceUse": null
   },
   {
+    "id": "on-happiness-epicurus",
+    "title": "On Happiness",
+    "author": "Epicurus",
+    "subjects": [
+      "Philosophy & Wisdom"
+    ],
+    "readingStatus": "reading",
+    "ownership": "unknown",
+    "referenceUse": null
+  },
+  {
     "id": "operating-system-concepts-abraham-silberschatz",
     "title": "Operating System Concepts",
     "author": "Abraham Silberschatz",
@@ -1000,17 +1011,6 @@
       "Personal Development & Self-Help"
     ],
     "readingStatus": "read",
-    "ownership": "unknown",
-    "referenceUse": null
-  },
-  {
-    "id": "the-art-of-happiness-epicurus",
-    "title": "The Art of Happiness",
-    "author": "Epicurus",
-    "subjects": [
-      "Philosophy & Wisdom"
-    ],
-    "readingStatus": "reading",
     "ownership": "unknown",
     "referenceUse": null
   },
