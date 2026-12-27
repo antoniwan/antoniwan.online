@@ -97,3 +97,7 @@ Each collection page has a visible breadcrumb and the same trail as a Breadcrumb
 Books has no snapshot date in its data, so its page carries no `dateModified` and its sitemap entry no `lastmod`. Movies and Games do (see their guides). `/collections` takes the newest of them.
 
 Each collection has a share card in `public/og/`, drawn by `pnpm og:collections` from the data. Rerun it and commit the cards after any snapshot changes.
+
+## Antonio's own word
+
+A selection entry may carry `status`, Antonio's own word on a book given after the inventory was last edited. It wins over the inventory, and the book may be missing from it. On December 27, 2026, he said he was reading Epicurus's On Happiness (Arcturus, 2024) and Addy Osmani's The Effective Software Engineer, and that the six books Reading now showed since October were no longer open; those six went to To read. Drop `status` once the inventory says the same.

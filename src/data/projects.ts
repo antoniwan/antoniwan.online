@@ -73,16 +73,6 @@ export const projects: Project[] = [
     featured: { id: 'rescue-copter-x', art: 'still', line: 'Coming to the App Store, Steam, and itch.io', action: 'See Rescue Copter X' },
   },
   {
-    title: 'Lifesworn',
-    category: 'games-and-books',
-    href: 'https://lifesworn.com',
-    subtitle: 'A 3D action RPG where you make your own champion',
-    body: "The game I've been dreaming about for years. You make your own champion and live their life. There's no studio: I make every call, and AI agents write the code, in Godot. It's coming to Steam for Windows, Mac, and Linux, with a demo, when it's ready.",
-    stack: 'Godot, GDScript',
-    logo: { src: '/projects/lifesworn-logo.svg', width: 170, height: 54 },
-    featured: { id: 'lifesworn', art: 'logo', line: 'Coming to Steam, demo too', action: 'Visit lifesworn.com' },
-  },
-  {
     title: 'Fermata',
     category: 'apps-and-tools',
     href: 'https://www.stronghandssoftheart.com/tools#fermata',
@@ -136,6 +126,16 @@ export const projects: Project[] = [
     stack: 'Rust, WebAssembly, WebGL2',
     still: { src: '/projects/the-object.webp', width: 640, height: 420 },
     featured: { id: 'the-object', art: 'still', line: 'Free in your browser', action: 'Touch the Object' },
+  },
+  {
+    title: 'Lifesworn',
+    category: 'games-and-books',
+    href: 'https://lifesworn.com',
+    subtitle: 'A 3D action RPG where you make your own champion',
+    body: "The game I've been dreaming about for years. You make your own champion and live their life. There's no studio: I make every call, and AI agents write the code, in Godot. It's paused for now.",
+    stack: 'Godot, GDScript',
+    logo: { src: '/projects/lifesworn-logo.svg', width: 170, height: 54 },
+    featured: { id: 'lifesworn', art: 'logo', line: 'Paused for now', action: 'Visit lifesworn.com' },
   },
   {
     title: 'Jam Buddy X',
@@ -198,7 +198,7 @@ export const projects: Project[] = [
     category: 'websites-and-writing',
     href: 'https://notes.antoniwan.online',
     repo: 'https://github.com/antoniwan/notes',
-    body: 'My public notebook. Essays in English and Spanish, and the devlogs for Uplift and Lifesworn, with a markdown copy of every post for people and agents. It also charts my own writing: how often I post and what about.',
+    body: 'My public notebook. Essays in English and Spanish, with a markdown copy of every post for people and agents. It also charts my own writing: how often I post and what about.',
     stack: 'Astro, TypeScript',
   },
   {

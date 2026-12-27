@@ -17,7 +17,7 @@
     "subjects": [
       "Personal Development & Self-Help"
     ],
-    "readingStatus": "reading",
+    "readingStatus": "to-read",
     "ownership": "unknown",
     "referenceUse": null
   },
@@ -140,7 +140,7 @@
     "subjects": [
       "Relationships & Trauma Recovery"
     ],
-    "readingStatus": "reading",
+    "readingStatus": "to-read",
     "ownership": "unknown",
     "referenceUse": null
   },
@@ -713,7 +713,7 @@
     "subjects": [
       "Philosophy & Wisdom"
     ],
-    "readingStatus": "reading",
+    "readingStatus": "to-read",
     "ownership": "unknown",
     "referenceUse": null
   },
@@ -735,7 +735,7 @@
     "subjects": [
       "Tech & Engineering"
     ],
-    "readingStatus": "reading",
+    "readingStatus": "to-read",
     "ownership": "unknown",
     "referenceUse": null
   },
@@ -791,6 +791,17 @@
       "Philosophy & Wisdom"
     ],
     "readingStatus": "read",
+    "ownership": "unknown",
+    "referenceUse": null
+  },
+  {
+    "id": "on-happiness-epicurus",
+    "title": "On Happiness",
+    "author": "Epicurus",
+    "subjects": [
+      "Philosophy & Wisdom"
+    ],
+    "readingStatus": "reading",
     "ownership": "unknown",
     "referenceUse": null
   },
@@ -900,7 +911,7 @@
     "subjects": [
       "Business & Psychology"
     ],
-    "readingStatus": "reading",
+    "readingStatus": "to-read",
     "ownership": "unknown",
     "referenceUse": null
   },
@@ -955,7 +966,7 @@
     "subjects": [
       "Sports & Coaching"
     ],
-    "readingStatus": "reading",
+    "readingStatus": "to-read",
     "ownership": "unknown",
     "referenceUse": null
   },
@@ -1132,6 +1143,17 @@
       "Creative & Design"
     ],
     "readingStatus": "read",
+    "ownership": "unknown",
+    "referenceUse": null
+  },
+  {
+    "id": "the-effective-software-engineer-addy-osmani",
+    "title": "The Effective Software Engineer",
+    "author": "Addy Osmani",
+    "subjects": [
+      "Tech & Engineering"
+    ],
+    "readingStatus": "reading",
     "ownership": "unknown",
     "referenceUse": null
   },

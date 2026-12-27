@@ -7,8 +7,11 @@
   },
   "trackedFloorHours": 5907,
   "nowPlaying": [
-    "lifesworn",
     "uplift",
+    "chronicle-of-remembrance",
+    "cute-dragons-x",
+    "rescue-copter-x",
+    "grand-theft-auto-vi",
     "the-outer-worlds-2",
     "star-wars-zero-company",
     "star-trek-voyager-across-the-unknown",
@@ -518,6 +521,23 @@
       "progress": 43
     },
     {
+      "id": "chronicle-of-remembrance",
+      "title": "Chronicle of Remembrance",
+      "year": null,
+      "decade": null,
+      "platforms": [
+        "PC"
+      ],
+      "genre": null,
+      "status": "playing",
+      "hours": null,
+      "progress": null,
+      "builtByMe": true,
+      "href": "https://www.stronghandssoftheart.com/games#chronicle-of-remembrance",
+      "stage": "In development",
+      "linkLabel": "About the game"
+    },
+    {
       "id": "civilization-v",
       "title": "Civilization V",
       "year": 2010,
@@ -721,6 +741,21 @@
       "status": "played",
       "hours": null,
       "progress": null
+    },
+    {
+      "id": "cute-dragons-x",
+      "title": "Cute Dragons X",
+      "year": null,
+      "decade": null,
+      "platforms": [],
+      "genre": null,
+      "status": "playing",
+      "hours": null,
+      "progress": null,
+      "builtByMe": true,
+      "href": "https://cute-dragons-x.stronghandssoftheart.com",
+      "stage": "In development",
+      "linkLabel": "Website"
     },
     {
       "id": "cyberpunk-2077",
@@ -1472,6 +1507,24 @@
       "progress": 10
     },
     {
+      "id": "grand-theft-auto-vi",
+      "title": "Grand Theft Auto VI",
+      "year": 2026,
+      "decade": 2020,
+      "platforms": [
+        "PS5"
+      ],
+      "genre": null,
+      "status": "playing",
+      "hours": {
+        "value": 133,
+        "display": "133h+",
+        "confidence": "floor",
+        "source": null
+      },
+      "progress": null
+    },
+    {
       "id": "greedfall-2",
       "title": "GreedFall 2",
       "year": null,
@@ -1865,7 +1918,7 @@
       "progress": null,
       "builtByMe": true,
       "href": "https://lifesworn.com",
-      "stage": "In development",
+      "stage": "Paused",
       "linkLabel": "Website"
     },
     {
@@ -2429,6 +2482,21 @@
       "progress": 37
     },
     {
+      "id": "rescue-copter-x",
+      "title": "Rescue Copter X",
+      "year": null,
+      "decade": null,
+      "platforms": [],
+      "genre": null,
+      "status": "playing",
+      "hours": null,
+      "progress": null,
+      "builtByMe": true,
+      "href": "https://www.stronghandssoftheart.com/games#rescue-copter-x",
+      "stage": "In development",
+      "linkLabel": "About the game"
+    },
+    {
       "id": "rise-of-the-ronin",
       "title": "Rise of the Ronin",
       "year": 2024,
@@ -2771,9 +2839,11 @@
     {
       "id": "star-trek-voyager-across-the-unknown",
       "title": "Star Trek: Voyager – Across the Unknown",
-      "year": null,
-      "decade": null,
-      "platforms": [],
+      "year": 2026,
+      "decade": 2020,
+      "platforms": [
+        "PC"
+      ],
       "genre": null,
       "status": "playing",
       "hours": null,
@@ -2835,9 +2905,11 @@
     {
       "id": "star-wars-zero-company",
       "title": "Star Wars: Zero Company",
-      "year": null,
-      "decade": null,
-      "platforms": [],
+      "year": 2026,
+      "decade": 2020,
+      "platforms": [
+        "PC"
+      ],
       "genre": null,
       "status": "playing",
       "hours": null,
