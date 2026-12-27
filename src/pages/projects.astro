@@ -6,6 +6,7 @@ import { SITE } from '../config/site';
 import Ledger from '../components/Ledger.astro';
 import ProjectArt from '../components/ProjectArt.astro';
 import ProjectMeta from '../components/ProjectMeta.astro';
+import ProjectAction from '../components/ProjectAction.astro';
 import { projects, workForOthers, type Project } from '../data/projects';
 
 // Structured data for "My own" only. Work for others belonged to employers and clients, so it is left out.
@@ -88,13 +89,15 @@ const schema = {
     <ul class="project-shelf" aria-label="Games and apps">
       {shelf.map(project => (
         <li class="project project--shelf" id={project.featured?.id}>
-          <a class="project__frame" href={project.href} tabindex="-1" aria-hidden="true"><ProjectArt project={project} /></a>
+          {project.aboutLink
+            ? <div class="project__frame" aria-hidden="true"><ProjectArt project={project} /></div>
+            : <a class="project__frame" href={project.href} tabindex="-1" aria-hidden="true"><ProjectArt project={project} /></a>}
           <div class="project__text">
-            <h3><a href={project.href}>{project.title}</a></h3>
+            <h3>{project.aboutLink ? project.title : <a href={project.href}>{project.title}</a>}</h3>
             {project.subtitle && <p class="project__subtitle">{project.subtitle}</p>}
             <p class="project__line">{project.featured?.line}</p>
             <p class="project__body">{project.body}</p>
-            <p class="project__action"><a class="button" href={project.href} {...cta(`project-${project.featured?.id}`)}>{project.featured?.action}</a></p>
+            <ProjectAction project={project} />
             <ProjectMeta project={project} />
           </div>
         </li>
@@ -106,11 +109,11 @@ const schema = {
         <li class="project project--book" id={project.featured?.id}>
           <ProjectArt project={project} />
           <div class="project__text">
-            <h3><a href={project.href}>{project.title}</a></h3>
+            <h3>{project.aboutLink ? project.title : <a href={project.href}>{project.title}</a>}</h3>
             {project.subtitle && <p class="project__subtitle">{project.subtitle}</p>}
             <p class="project__line">{project.featured?.line}</p>
             <p class="project__body">{project.body}</p>
-            <p class="project__action"><a class="button" href={project.href} {...cta(`project-${project.featured?.id}`)}>{project.featured?.action}</a></p>
+            <ProjectAction project={project} />
             <ProjectMeta project={project} />
           </div>
         </li>
@@ -121,8 +124,9 @@ const schema = {
     <ul class="project-rows">
       {others.map(project => (
         <li class="project-row">
-          <h3><a href={project.href}>{project.title}</a></h3>
+          <h3>{project.aboutLink ? project.title : <a href={project.href}>{project.title}</a>}</h3>
           <p>{project.body}</p>
+          {project.aboutLink && <p class="project-row__about"><a href={project.href}>{project.aboutLink}</a></p>}
           <ProjectMeta project={project} />
         </li>
       ))}

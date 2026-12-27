@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.48.5 — 2026-12-27
+
+- A button now only opens the thing itself: Play Uplift, Open Sky First, Open Keys Wizard, Touch the Object, and the two picture books. Projects that aren't out yet (Chronicle of Remembrance, Cute Dragons X, Rescue Copter X, Fermata, Lifesworn, Jam Buddy X) and Unblinking, which is source code for now, have no button, and their title and picture aren't links. A plain link says where it goes instead, such as "About the game on stronghandssoftheart.com".
+- Now playing links out only to a game you can play; the others link to their tile on Projects. On Games, the title and "I built this" of my own games go to Projects too.
+
 ## 1.48.4 — 2026-12-27
 
 - Home's intro says I make games and small tools, in place of naming only Uplift and Lifesworn. Writing no longer repeats "I write at Notes", and Making's line names the art piece and drops "learning to make".

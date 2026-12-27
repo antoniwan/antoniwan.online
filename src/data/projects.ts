@@ -22,9 +22,15 @@ export interface Project {
   /**
    * The games, the apps, and the picture books lead Projects as tiles, and Home shows the same ones as small tiles.
    * `art` is the logo, a still from the work, or one of the books' CSS illustrations; `line` is one short fact, such as where it plays;
-   * `action` labels the tile's one button, which opens `href`.
+   * `action` labels the tile's one button, which opens `href`. A button only ever opens the thing itself, so a project
+   * that is not out has no `action`.
    */
-  featured?: { id: string; art: 'logo' | 'still' | 'sky' | 'line'; line: string; action: string };
+  featured?: { id: string; art: 'logo' | 'still' | 'sky' | 'line'; line: string; action?: string };
+  /**
+   * For a project nobody can use yet, or one with nothing to run but its source: the words of a plain link that says
+   * where `href` goes, such as "About the game on stronghandssoftheart.com". Its title and picture are then not links.
+   */
+  aboutLink?: string;
 }
 
 /**
@@ -40,7 +46,8 @@ export const projects: Project[] = [
     body: 'You are the Champion, with a sword, a bow, and a torch, in the Old Wood: infected wolves, a poachers\' camp, and the dead of a cave. Played on a gamepad. Very early, and the name is a working title.',
     stack: 'Godot, GDScript',
     still: { src: '/projects/chronicle-of-remembrance-night.webp', width: 960, height: 540 },
-    featured: { id: 'chronicle-of-remembrance', art: 'still', line: 'In progress', action: 'See Chronicle of Remembrance' },
+    featured: { id: 'chronicle-of-remembrance', art: 'still', line: 'In progress' },
+    aboutLink: 'About the game on stronghandssoftheart.com',
   },
   {
     title: 'Uplift',
@@ -60,7 +67,8 @@ export const projects: Project[] = [
     body: 'Made with my family. Make your own little dragon, then fly, hug, race, and build a home with friends. No fighting and no losing.',
     stack: 'Godot, GDScript',
     still: { src: '/projects/cute-dragons-x.webp', width: 960, height: 540 },
-    featured: { id: 'cute-dragons-x', art: 'still', line: 'Coming to the App Store, Steam, and itch.io', action: 'Meet the Dragons' },
+    featured: { id: 'cute-dragons-x', art: 'still', line: 'Coming to the App Store, Steam, and itch.io' },
+    aboutLink: 'About the game on its own site',
   },
   {
     title: 'Rescue Copter X',
@@ -70,7 +78,8 @@ export const projects: Project[] = [
     body: 'Winch people off roofs, hilltops, and rafts, put out fires, and spend your pay on a better copter. Lives saved is the score, and the crew never carries weapons.',
     stack: 'Godot, GDScript',
     still: { src: '/projects/rescue-copter-x.webp', width: 960, height: 540 },
-    featured: { id: 'rescue-copter-x', art: 'still', line: 'Coming to the App Store, Steam, and itch.io', action: 'See Rescue Copter X' },
+    featured: { id: 'rescue-copter-x', art: 'still', line: 'Coming to the App Store, Steam, and itch.io' },
+    aboutLink: 'About the game on stronghandssoftheart.com',
   },
   {
     title: 'Fermata',
@@ -80,7 +89,8 @@ export const projects: Project[] = [
     body: 'It reads my own song library, shows my part on piano or guitar as falling notes, notation, or tab, and waits until I play the right notes. The songs never leave the Mac.',
     stack: 'Swift, SwiftUI',
     still: { src: '/projects/fermata.webp', width: 960, height: 515 },
-    featured: { id: 'fermata', art: 'still', line: 'Coming to the Mac', action: 'See Fermata' },
+    featured: { id: 'fermata', art: 'still', line: 'Coming to the Mac' },
+    aboutLink: 'About the app on stronghandssoftheart.com',
   },
   {
     title: 'Sky First Oil Painting',
@@ -108,12 +118,12 @@ export const projects: Project[] = [
     title: 'Unblinking',
     category: 'apps-and-tools',
     href: 'https://github.com/antoniwan/unblinking-desktop',
-    repo: 'https://github.com/antoniwan/unblinking-desktop',
     subtitle: 'A small eye that watches you from your desktop',
     body: 'It watches you through your webcam: it locks on when you sit down, looks for you when you leave, and flinches at a bang. It never goes online.',
     stack: 'Rust, wgpu, on-device face tracking',
     still: { src: '/projects/unblinking.webp', width: 320, height: 320 },
-    featured: { id: 'unblinking', art: 'still', line: 'Open source · Windows', action: 'Get it on GitHub' },
+    featured: { id: 'unblinking', art: 'still', line: 'Open source · Windows' },
+    aboutLink: 'Source code on GitHub',
   },
   {
     title: 'The Object',
@@ -135,7 +145,8 @@ export const projects: Project[] = [
     body: "The game I've been dreaming about for years. You make your own champion and live their life. There's no studio: I make every call, and AI agents write the code, in Godot. It's paused for now.",
     stack: 'Godot, GDScript',
     logo: { src: '/projects/lifesworn-logo.svg', width: 170, height: 54 },
-    featured: { id: 'lifesworn', art: 'logo', line: 'Paused for now', action: 'Visit lifesworn.com' },
+    featured: { id: 'lifesworn', art: 'logo', line: 'Paused for now' },
+    aboutLink: 'About the game on lifesworn.com',
   },
   {
     title: 'Jam Buddy X',
@@ -143,6 +154,7 @@ export const projects: Project[] = [
     href: 'https://www.stronghandssoftheart.com/tools#jam-buddy-x',
     body: 'A jamming buddy for when I play guitar or piano. For now it is a drummer that follows along: pick a song form, a beat, and a kit, and it plays the parts and fills into the next one. Not out yet; there are screenshots and a short video.',
     stack: 'In progress',
+    aboutLink: 'Screenshots and video on stronghandssoftheart.com',
   },
   {
     title: 'Peak Hold',

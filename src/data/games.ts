@@ -38,7 +38,7 @@ export interface Game {
   href?: string;
   /** Where a game Antonio made stands, shown in place of a year: "In playtest", "In development". */
   stage?: string;
-  /** The words on the link to `href` in Now playing. */
+  /** The words on Now playing's link to `href`. Only a game you can play now has one: a link there opens the game. */
   linkLabel?: string;
 }
 
